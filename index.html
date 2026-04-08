@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+</head>
+
+<body>
+
+    <div class="main-container">
+
+        
+        <div class="left">
+            <h1>Contact Us</h1>
+            <p>Let us know how we can help.</p>
+        </div>
+
+
+        <div class="right">
+
+           
+            <form id="contactForm">
+
+                <div class="row">
+                    <div class="input-group">
+                        <input type="text" required>
+                        <label>Name<span class="required">*</span></label>
+                    </div>
+
+                    <div class="input-group">
+                        <input type="email" required>
+                        <label>Your Email Address<span class="required">*</span></label>
+                    </div>
+                </div>
+
+                <div class="input-group select">
+                    <select required>
+                        <option value="Choose Option">Choose Option</option>
+                        <option>General</option>
+                        <option>Support</option>
+                        <option>Sales</option>
+                    </select>
+                    <label>Type of Inquiry<span class="required">*</span></label>
+                </div>
+
+                <div class="input-group">
+                    <input type="text">
+                    <label>Company<span class="required">*</span></label>
+                </div>
+
+                <div class="input-group select">
+                    <select required >
+                        <option>India</option>
+                        <option>Germany</option>
+                        <option>USA</option>
+                        <option>UK</option>
+                    </select>
+                    <label>Country<span class="required">*</span></label>
+                </div>
+
+                <div class="input-group textarea">
+                    <textarea required></textarea>
+                    <label>Your Message<span class="required">*</span></label>
+                </div>
+
+                <div class="checkbox">
+                    <input type="checkbox" required>
+                    <p>
+                        By submitting this form, I understand that my data will be processed by WNS (Holdings) Ltd.
+                        as described in the <span>Privacy Policy</span>.
+                        <span class="required">*Required</span>
+                    </p>
+                </div>
+
+                <div class="captcha">
+                    <div class="g-recaptcha" data-sitekey="6LdUlqwsAAAAAE6gtCXhg8Z8WWVUrSiKFy3toAG3">
+                    </div>
+                </div>
+
+                <button type="submit">SUBMIT</button>
+
+            </form>
+
+
+            
+            <div id="successMessage" class="success-box">
+
+                <h2>Message Sent Successfully</h2>
+
+                <p>
+                    Your message reached successfully.
+                    <br>
+                    We will contact you soon.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
